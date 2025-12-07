@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+
+
+* {
+  font-family: sans-serif;
+  background-color: rgb(0, 0, 0);
+  font-family: 'Pixelify Sans', sans-serif;
+  color: #ffffff;
+}
+
+#counter{
+          display: flex;
+          justify-content: center;
+}
+
+#buttons{
+
+          display: flex;
+          justify-content: center;
+
+}
+
+#title{
+          text-align: center;
+}
